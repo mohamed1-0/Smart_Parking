@@ -24,8 +24,8 @@ CSV Dataset (data/raw/parking_events.csv)
 Clone the repository:
 
 ```powershell
-git clone https://github.com/mohamed1-0/smart-parking-bigdata.git
-cd smart-parking-bigdata
+git clone https://github.com/mohamed1-0/Smart_Parking.git
+cd Smart_Parking
 ```
 
 > The folder name you clone into sets the Compose project name (it prefixes the Docker volumes). Keep the same folder name across machines so everyone uses the same volume names.
